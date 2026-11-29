@@ -13,6 +13,7 @@ FoodSense helps budget-conscious international residents in Sydney see what is i
 | | |
 |---|---|
 | **Role** | UI/UX designer: interaction design, visual design, prototyping |
+| **Commissioning team** | pantrypal |
 | **Client input** | Commission brief and two interview records |
 | **Users** | Residents with limited storage, a fixed budget and a shared fridge |
 | **Platform** | iOS, iPhone 16 Pro canvas (402 × 874 pt) |

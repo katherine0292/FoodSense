@@ -37,8 +37,8 @@ C = {
 # ---- brief
 "bg.label": ("委托背景", "Brief"),
 "bg.title": ("狭小共享厨房里的三个时刻", "Three moments in a small shared kitchen"),
-"bg.p": ("FoodSense 面向储物空间有限、预算固定、和别人共用冰箱的人。委托书点名了三个要设计的时刻。",
-         "FoodSense is for people with limited storage, a fixed budget and a shared fridge. The brief named three moments to design for."),
+"bg.p": ("委托团队：pantrypal。FoodSense 面向储物空间有限、预算固定、和别人共用冰箱的人。委托书点名了三个要设计的时刻。",
+         "Commissioning team: pantrypal. FoodSense is for people with limited storage, a fixed budget and a shared fridge. The brief named three moments to design for."),
 "bg.c1.t": ("放好食材", "Putting groceries away"),
 "bg.c1.d": ("不用一样样手打，就能把新买的东西记下来。", "Get new food recorded without typing every item."),
 "bg.c2.t": ("回家路上", "On the way home"),
