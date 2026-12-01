@@ -4,6 +4,35 @@
 .fs-walkthrough video{display:block;width:min(100%,418px);height:auto;aspect-ratio:836/1780;margin:0 auto;border-radius:28px;background:#eeebe3;box-shadow:0 18px 54px #29251b18}
 .fs-walkthrough figcaption{margin:22px auto 0;line-height:1.8;color:var(--ink-3);font-size:13px}
 .fs-walkthrough figcaption a{color:var(--ink);text-underline-offset:3px;white-space:nowrap}
+
+/* ===== overview layer (added) ===== */
+.vseg{display:inline-flex;border:1px solid var(--line-2);border-radius:99px;padding:3px}
+.vseg button{padding:5px 12px;border-radius:99px;font-size:12.5px;color:var(--ink-2);white-space:nowrap;cursor:pointer;border:0;background:none;font-family:inherit}
+.vseg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+html[lang="en"] .gl-zh{display:none!important}html:not([lang="en"]) .gl-en{display:none!important}
+html.view-concise section.ch:not(#c-overview):not(#c-glance){display:none}
+html.view-concise .rail,html.view-concise .menu-btn,html.view-concise .chip-now{display:none}
+#c-glance{padding-block:clamp(36px,4.5vw,64px)}
+.gl-head{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.gl-head h2{margin:0;font-size:clamp(26px,3.3vw,44px);line-height:1.1;letter-spacing:-.03em;font-weight:600;max-width:24ch}
+.gl-nums{display:flex;gap:clamp(18px,3vw,44px);flex-wrap:wrap}.gl-nums div b{display:block;font-size:clamp(34px,4.4vw,60px);line-height:1;letter-spacing:-.04em;font-weight:500;color:var(--acc-ink)}.gl-nums div span{display:block;font-size:13px;color:var(--ink-2);margin-top:6px;max-width:16ch}
+.gl-rows{border-top:1px solid var(--line-2)}
+.gl-row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;padding:20px 0;border-bottom:1px solid var(--line-2)}
+.gl-row>h3{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-ink);font-weight:600;padding-top:3px}
+.gl-row p{margin:0;font-size:clamp(15px,1.15vw,17px);line-height:1.55;max-width:74ch}
+.gl-row ol{margin:0;padding:0;list-style:none;display:grid;gap:12px;max-width:74ch;counter-reset:gl}
+.gl-row ol li{position:relative;padding-left:34px;font-size:clamp(15px,1.15vw,17px);line-height:1.55;counter-increment:gl}
+.gl-row ol li::before{content:counter(gl);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--acc-soft);color:var(--acc-ink);font-size:12px;font-weight:600;display:grid;place-items:center}
+.gl-row ol li b{font-weight:600}
+.gl-shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 12px;margin:0 calc(-1 * max(18px,(100vw - 1180px)/2));padding-inline:max(18px,calc((100vw - 1180px)/2));overscroll-behavior-x:contain}
+.gl-shot{flex:none;scroll-snap-align:start;border:0;background:none;padding:0;text-align:left;cursor:zoom-in;color:inherit;font:inherit}
+.gl-shot img{display:block;height:clamp(340px,56vh,520px);width:auto;border-radius:14px;box-shadow:0 16px 34px -22px rgba(0,0,0,.5);background:#eee}
+.gl-shot small{display:block;margin-top:9px;font-size:12px;color:var(--ink-2);max-width:230px}
+.gl-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.gl-act a,.gl-act button{font:500 14px var(--f);text-decoration:none;padding:11px 20px;border-radius:99px;border:1px solid var(--ink);color:var(--ink);background:none;cursor:pointer}.gl-act .p{background:var(--ink);color:var(--paper)}
+.gl-lb{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:rgba(15,13,10,.92);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}.gl-lb.open{opacity:1;visibility:visible;transition:opacity .3s}
+.gl-lb img{max-width:min(92vw,1000px);max-height:82vh;border-radius:12px}.gl-lb p{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom,0px));text-align:center;color:#ddd;font-size:12px;margin:0}
+.gl-lb button{position:absolute;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.3);color:#fff;width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:18px}.gl-lb .x{top:calc(16px + env(safe-area-inset-top,0px));right:16px}.gl-lb .n{top:50%;margin-top:-22px}.gl-lb .l{left:16px}.gl-lb .r{right:16px}
+@media(max-width:800px){.gl-row{grid-template-columns:1fr;gap:8px}.gl-shots{margin:0 -18px;padding-inline:18px}.gl-shot img{height:min(60vh,460px)}.gl-lb .n{top:auto;bottom:64px;margin:0}.vseg button{padding:5px 9px}}
 </style>
 <title>FoodSense</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -783,7 +812,7 @@ html.zh .slide h3{font-weight:400}
     <a class="word" href="#" data-go="hero">FOODSENSE</a>
     <button class="menu-btn" id="menu-open" aria-haspopup="dialog"><i><b></b><b></b></i><span>Menu</span></button>
     <span class="sp"></span>
-    <div class="langs" role="group" aria-label="Language"><button id="l-zh" aria-pressed="false">中</button><button id="l-en" aria-pressed="true">EN</button></div>
+    <div class="vseg" id="viewseg" role="group" aria-label="View"><button type="button" data-v="concise" aria-pressed="true"><span class="gl-zh">精简</span><span class="gl-en">Concise</span></button><button type="button" data-v="full" aria-pressed="false"><span class="gl-zh">完整</span><span class="gl-en">Full</span></button></div><div class="langs" role="group" aria-label="Language"><button id="l-zh" aria-pressed="false">中</button><button id="l-en" aria-pressed="true">EN</button></div>
   </div>
   <span class="prog" id="prog"></span>
 </header>
@@ -812,6 +841,7 @@ html.zh .slide h3{font-weight:400}
       <h2 class="h2" data-k="ov.title"></h2>
       <p class="para" data-k="ov.p"></p>
       </div></div></section>
+<section class="ch" id="c-glance" data-nav="速览|At a glance"><div class="wrap"><div class="gl-head"><h2><span class="gl-zh">把冰箱里的食材变成今晚的一餐，摄像头的每一次判断都由用户确认。</span><span class="gl-en">Turn what is in the fridge into tonight’s dinner, with every camera guess checked by the user.</span></h2><div class="gl-nums"><div><b>25</b><span><span class="gl-zh">屏 iOS 界面，4 条流程</span><span class="gl-en">iOS screens in 4 flows</span></span></div><div><b>3</b><span><span class="gl-zh">个可点击原型</span><span class="gl-en">clickable prototypes</span></span></div><div><b>10</b><span><span class="gl-zh">张纸稿</span><span class="gl-en">paper sketches</span></span></div></div></div><div class="gl-rows"><div class="gl-row"><h3><span class="gl-zh">问题</span><span class="gl-en">Problem</span></h3><div><p><span class="gl-zh">小而共用的厨房、固定预算、没时间做决定：不用逐项输入就记录食材，看清该先吃什么，再选一道做得成的菜。</span><span class="gl-en">A small shared kitchen, a fixed budget and little time to decide: record groceries without typing every item, see what to use first, and pick something doable.</span></p></div></div><div class="gl-row"><h3><span class="gl-zh">证据</span><span class="gl-en">Evidence</span></h3><div><p><span class="gl-zh">客户提供的两份访谈记录（经常请客的合租者；一个人做饭、收纳有限的人）用于形成设计假设，并合成一个设计用的人物画像。它们支持假设，不代表普遍比例。</span><span class="gl-en">Two client interview records (a shared house that hosts often; someone who cooks for one with limited storage) formed the design hypotheses, plus a composite persona. They support hypotheses, not prevalence.</span></p></div></div><div class="gl-row"><h3><span class="gl-zh">关键决策与取舍</span><span class="gl-en">Decisions and trade-offs</span></h3><div><ol><li><span class="gl-zh">先确认再入库：识别结果是可勾选的草稿，只有勾选的才进入库存，漏掉的可手动补录。</span><span class="gl-en">Review before adding: detections arrive as selectable drafts, only ticked items enter the pantry, and a manual route covers misses.</span></li><li><span class="gl-zh">从“优先吃”到做得成的菜：临期与过期分开，菜谱卡在开始前就显示时间、食材覆盖率和缺少的食材，缺的可加入购物清单。</span><span class="gl-en">From “use first” to a feasible recipe: due-soon and past-date are separate, and recipe cards show time, ingredient coverage and missing items before commitment.</span></li><li><span class="gl-zh">烹饪后库存仍可核对：完成时先确认用掉了什么再扣减；传感器提示绝不被标成“安全”。</span><span class="gl-en">Keep the inventory reviewable after cooking: confirm what was fully used before removal; a sensor cue is never labelled as safe.</span></li></ol></div></div><div class="gl-row"><h3><span class="gl-zh">验证</span><span class="gl-en">Validation</span></h3><div><p><span class="gl-zh">目前没有用户测试结果；浏览器演示支持库存编辑、收藏、购物清单和计时器。</span><span class="gl-en">No user-test results yet. Browser demos support pantry edits, favourites, shopping lists and timers.</span></p></div></div><div class="gl-row"><h3><span class="gl-zh">成果</span><span class="gl-en">Result</span></h3><div><p><span class="gl-zh">10 张纸稿、4 条流程中的 25 个 iOS 状态，以及 3 个可点击原型；这些数字说明范围，不代表用户影响。</span><span class="gl-en">10 paper screens, 25 iOS states in 4 flows and 3 clickable prototypes. These counts describe scope, not user impact.</span></p></div></div><div class="gl-row"><h3><span class="gl-zh">边界与下一步</span><span class="gl-en">Limits and next step</span></h3><div><p><span class="gl-zh">识别和设备数据为模拟，没有构建识别模型。下一步：测试识别纠错、确认食材与选菜所需时间，以及对菜谱推荐的理解。</span><span class="gl-en">Detection and device data are simulated and no recognition model was built. Next: test detection-error correction, time to confirm groceries and choose a meal, and comprehension of recipe suggestions.</span></p></div></div><div class="gl-row"><h3><span class="gl-zh">高保真界面</span><span class="gl-en">Hi-fi screens</span></h3><div class="gl-shots"><button type="button" class="gl-shot" data-glk="0"><img src="img/shot/01-welcome.jpg" alt="" loading="lazy"><small class="gl-zh">欢迎页</small><small class="gl-en">Fresh food. Less waste.</small></button><button type="button" class="gl-shot" data-glk="1"><img src="img/shot/02-today.jpg" alt="" loading="lazy"><small class="gl-zh">今日</small><small class="gl-en">Today</small></button><button type="button" class="gl-shot" data-glk="2"><img src="img/shot/05-ingredient.jpg" alt="" loading="lazy"><small class="gl-zh">食材详情</small><small class="gl-en">Ingredient detail</small></button><button type="button" class="gl-shot" data-glk="3"><img src="img/shot/10-scan-results.jpg" alt="" loading="lazy"><small class="gl-zh">确认识别结果</small><small class="gl-en">Review detected food</small></button><button type="button" class="gl-shot" data-glk="4"><img src="img/shot/11-my-fridge.jpg" alt="" loading="lazy"><small class="gl-zh">我的冰箱</small><small class="gl-en">My fridge</small></button><button type="button" class="gl-shot" data-glk="5"><img src="img/shot/14-recipe-match.jpg" alt="" loading="lazy"><small class="gl-zh">菜谱匹配</small><small class="gl-en">Recipe match</small></button></div></div></div><div class="gl-act"><a class="p" href="prototypes/ios/index.html" target="_blank" rel="noopener"><span class="gl-zh">体验 iOS 原型 ↗</span><span class="gl-en">Try the iOS prototype ↗</span></a><button type="button" data-gl-full><span class="gl-zh">查看完整案例 ↓</span><span class="gl-en">View the full case ↓</span></button></div></div></section>
 <section class="ch" id="c-video" data-nav="nav.video">
   <div class="wrap">
     <div class="head"><div class="row"><span class="lbl" data-k="video.label"></span></div><h2><span class="mask"><span data-k="video.title"></span></span></h2><p class="lede rv" data-k="video.lede"></p></div>
@@ -1402,4 +1432,25 @@ else Promise.all([use('artifact'),use('user')]).then(async([a,u])=>{art=a;let ca
 .dots5 u{flex:1;max-width:none}.dots5{display:flex;width:100%}
 .sbfig{max-width:960px}.sbfig .fig.wide img{aspect-ratio:auto}
 </style>
+<div class="gl-lb" id="gl-lb" role="dialog" aria-modal="true"><button type="button" class="x" data-n="0" aria-label="Close">✕</button><button type="button" class="n l" data-n="-1" aria-label="Previous">←</button><img id="gl-lbimg" alt=""><button type="button" class="n r" data-n="1" aria-label="Next">→</button><p id="gl-lbcap"></p></div>
+<script>
+(function(){
+  var KEY="fs-view",R=document.documentElement;
+  function get(){try{return localStorage.getItem(KEY)==="full"?"full":"concise"}catch(e){return"concise"}}
+  function set(v,save){R.classList.toggle("view-concise",v==="concise");Array.prototype.forEach.call(document.querySelectorAll("#viewseg button"),function(b){b.setAttribute("aria-pressed",b.dataset.v===v)});if(save){try{localStorage.setItem(KEY,v)}catch(e){}}requestAnimationFrame(function(){dispatchEvent(new Event("resize"))})}
+  set(get(),false);
+  function reveal(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(el&&!el.offsetParent&&R.classList.contains("view-concise")){set("full",true);setTimeout(function(){el.scrollIntoView()},60)}}
+  addEventListener("hashchange",reveal);reveal();
+  document.addEventListener("click",function(e){
+    var b=e.target.closest("#viewseg button");if(b){set(b.dataset.v,true);if(b.dataset.v==="concise")scrollTo(0,0);return}
+    if(e.target.closest("[data-gl-full]")){set("full",true);var s=document.getElementById("c-glance");var n=s&&s.nextElementSibling;if(n)setTimeout(function(){n.scrollIntoView({behavior:"smooth"})},80);return}
+    var sh=e.target.closest(".gl-shot");if(sh){list=Array.prototype.map.call(document.querySelectorAll(".gl-shot"),function(x){return{src:x.querySelector("img").currentSrc||x.querySelector("img").src,cap:(function(){var s=x.querySelectorAll("small");for(var i=0;i<s.length;i++){if(s[i].offsetParent)return s[i].textContent}return""})()}});k=+sh.dataset.glk;show();lb.classList.add("open");return}
+    var n=e.target.closest(".gl-lb [data-n]");if(n){var v=+n.dataset.n;if(v){k=(k+v+list.length)%list.length;show()}else lb.classList.remove("open");return}
+    if(e.target===lb)lb.classList.remove("open");
+  });
+  var lb=document.getElementById("gl-lb"),list=[],k=0;
+  function show(){var it=list[k];document.getElementById("gl-lbimg").src=it.src;document.getElementById("gl-lbcap").textContent=it.cap+"  ·  "+(k+1)+" / "+list.length}
+  addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");else if(e.key==="ArrowRight"){k=(k+1)%list.length;show()}else if(e.key==="ArrowLeft"){k=(k-1+list.length)%list.length;show()}},true);
+})();
+</script>
 </body></html>
