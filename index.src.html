@@ -22,7 +22,7 @@ html.zh .mono{font-weight:400;letter-spacing:.06em}
 lat{font-weight:inherit}html.zh lat{font-weight:var(--fw,inherit);letter-spacing:var(--ls,inherit)}
 .dk{background:var(--plum);color:#F3EEE6;--ink:#F3EEE6;--ink2:#C9BBAE;--ink3:#9488B0;--line:rgba(243,238,230,.16)}
 
-.bar{position:fixed;inset:0 0 auto;z-index:70;display:flex;align-items:center;gap:16px;padding:14px clamp(20px,4vw,56px);pointer-events:none}
+.bar{position:fixed;inset:0 0 auto;z-index:70;display:flex;align-items:center;gap:16px;padding:14px 56px;pointer-events:none}
 .bar>*{pointer-events:auto}
 .bar .w{font-size:15px;color:#1A1612;white-space:nowrap;transition:color .3s}.bar.on-dk .w{color:#fff}.bar .sp{flex:1}
 .lang{display:flex;gap:2px;padding:3px;background:rgba(23,19,15,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(243,238,230,.16);border-radius:99px}
@@ -59,7 +59,7 @@ html.zh .k{font-weight:400;letter-spacing:.06em}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:110px 0 64px;background:radial-gradient(60% 55% at 90% 0%,rgba(110,154,116,.35),transparent 70%),radial-gradient(50% 45% at 0% 100%,rgba(217,119,75,.18),transparent 70%),#17130F;color:#F3EEE6;--ink:#F3EEE6;--ink2:#C9BBAE;--ink3:#948578;--line:rgba(243,238,230,.16);overflow:hidden}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 520px;gap:20px;align-items:center}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:24px;align-items:center}
 .stage{position:relative;height:600px}
 .dev{width:var(--pw,220px);aspect-ratio:349/760;border-radius:36px;padding:7px;background:linear-gradient(145deg,#3a2c24,#0d0806);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 80px -20px rgba(0,0,0,.7),0 0 110px -30px rgba(110,154,116,.35);cursor:zoom-in;margin:0;position:absolute}
 .dev img{width:100%;height:100%;object-fit:cover;border-radius:30px;display:block}
@@ -71,14 +71,14 @@ html.zh .k{font-weight:400;letter-spacing:.06em}
 .hero h1 em{font-style:italic;color:#9CC4A1}
 html.zh .hero h1{font-weight:500;letter-spacing:0;line-height:1.12;font-size:56px;max-width:none;white-space:nowrap}html.zh .hero h1 em{font-style:normal}
 .hero .sub{margin-top:22px;font-size:21px;line-height:1.5;color:var(--ink2);max-width:27em;position:relative}
-.hmeta{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin-top:34px;max-width:560px;position:relative}.hmeta>div:last-child{grid-column:1/-1}
+.hmeta{display:grid;gap:12px;margin-top:30px;max-width:600px;position:relative}.hmeta>div{display:grid;grid-template-columns:96px 1fr;gap:0 16px;align-items:baseline}.hmeta span{margin:0!important}
 .hmeta span{display:block;color:var(--ink3);margin-bottom:6px}.hmeta p{font-size:15.5px;line-height:1.5}
 .fl{position:absolute;pointer-events:none;animation:flo 7s ease-in-out infinite;filter:drop-shadow(0 14px 14px rgba(58,38,25,.22))}
 .fl svg{display:block;transform:translate(calc(var(--px2,0) * var(--k,1) * 1px),calc(var(--py2,0) * var(--k,1) * 1px));transition:transform .4s var(--ease)}
 @keyframes flo{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -16px;rotate:6deg}}
-.try{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:20px}
-.try>span{font-size:14.5px;color:var(--ink2);margin-right:4px}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 12px;border-radius:99px;border:1.5px dashed rgba(156,196,161,.7);background:rgba(243,238,230,.06);color:#F3EEE6;font-size:15px;font-weight:500;transition:.3s var(--ease)}
+.try{display:flex;align-items:center;flex-wrap:wrap;gap:10px 8px;margin-top:22px}.try>span:first-child{flex:0 0 100%}
+.try>span{font-size:14.5px;color:var(--ink2);margin-right:4px;white-space:nowrap}.tcount{flex:0 0 100%;margin:4px 0 0!important}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px 8px 10px;white-space:nowrap;border-radius:99px;border:1.5px dashed rgba(156,196,161,.7);background:rgba(243,238,230,.06);color:#F3EEE6;font-size:14.5px;font-weight:500;transition:.3s var(--ease)}
 .chip i{width:20px;height:20px;border-radius:50%;border:1.5px solid #9CC4A1;display:grid;place-items:center;font-style:normal;font-size:12px;color:transparent;transition:.3s}
 .chip.on{border:1.5px solid #9CC4A1;background:rgba(110,154,116,.35);color:#E6F2E6}
 .chip.on i{background:#6E9A74;border-color:#6E9A74;color:#fff}
@@ -231,10 +231,8 @@ html.zh .ri b{letter-spacing:0}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(23,19,15,.93);display:none;place-items:center;padding:24px;cursor:zoom-out;overflow:auto}.lb.on{display:grid}.lb img{max-height:92vh;max-width:94vw;border-radius:16px}
 
 
-@media(max-width:1180px) and (min-width:821px){
-  .hgrid{grid-template-columns:1fr;gap:10px}.stage{height:520px;width:520px;max-width:100%;margin:0 auto}
-}
 @media(max-width:820px){
+  .bar{padding:14px 20px}.hmeta>div{grid-template-columns:1fr;gap:2px}
   .hgrid{grid-template-columns:1fr;gap:10px}.stage{height:400px}.stage .p1,.stage .p3{--pw:124px;border-radius:22px;padding:5px}.stage .p2{--pw:154px;margin-left:-77px;border-radius:26px;padding:6px}.dev img{border-radius:18px}.hmeta{grid-template-columns:1fr}
   :root{--px:20px}
   .rail{right:6px}.rail button{height:36px}.rail button i{width:10px;height:10px;border-width:2px;margin-right:4px}.rail button.now i{width:16px;height:16px;margin-right:1px}.rail button em{display:none}.rail::before,.rail-fill{right:9px}
@@ -266,6 +264,8 @@ html.zh .ri b{letter-spacing:0}
 }
 
 .mph{display:none}.mph img{width:100%;border-radius:26px;box-shadow:0 26px 40px -22px rgba(58,38,25,.55);border:6px solid #17130F}
+
+h1,h2,h3,h4,.ev,.note b,.pn,blockquote,.hmeta p,.sub,.lede,.m1 p,.two p,.reqs p,.flip p,.steps4 small,.ri p,.gl span,.sub{text-wrap:balance}
 </style>
 </head><body>
 <div class="bar" id="bar"><a class="w" id="backLink" href="https://katherine0292.github.io/portfolio/" aria-label="Back to portfolio">← Katherine Lin</a><span class="sp"></span><div class="lang" role="group" aria-label="Language"><button id="l-zh" aria-pressed="false">中</button><button id="l-en" aria-pressed="true">EN</button></div></div>
@@ -279,7 +279,7 @@ html.zh .ri b{letter-spacing:0}
     <h1 data-t="Fresh food.<br><em>Less waste.</em>|从冰箱到<em>今晚的晚餐</em>"></h1>
     <p class="sub" data-t="An iPhone app that turns what’s in your fridge into tonight’s dinner.|一款把冰箱里现有食材变成今晚晚餐的 iPhone 应用。"></p>
     <div class="hmeta">
-      <div><span class="mono" data-t="Role|角色"></span><p data-t="UI/UX designer: interaction design, visual design and prototype delivery|UI/UX 设计师：交互设计、视觉设计和原型交付"></p></div>
+      <div><span class="mono" data-t="Role|角色"></span><p data-t="UI/UX designer: interaction, visual design, prototype delivery|UI/UX 设计师：交互设计、视觉设计和原型交付"></p></div>
       <div><span class="mono" data-t="Platform|平台"></span><p data-t="iOS, iPhone 16 Pro canvas|iOS，iPhone 16 Pro 画布"></p></div>
       <div><span class="mono" data-t="Deliverables|交付物"></span><p data-t="Persona · 10 paper screens · 25 iOS states · 3 prototypes|画像 · 10 张纸稿 · 25 个 iOS 状态 · 3 个原型"></p></div>
     </div>
@@ -389,7 +389,7 @@ html.zh .ri b{letter-spacing:0}
   <div class="wrap"><div class="head"><span class="num" style="-webkit-text-stroke-color:rgba(156,196,161,.3)">06</span><span class="mono lab" style="background:rgba(156,196,161,.2);color:#C9BBAE" data-t="Outcomes and next steps|成果与下一步"></span>
     <h2 class="h rv" style="color:#F4EEFF" data-t="The result is a reviewable design and prototype|成果是一套可评审的设计与原型"></h2></div>
     <div class="receipt rv" style="--ink:#2A2530">
-      <h3>FoodSense</h3><div class="sub" data-t="Delivery receipt · scope, not impact|交付清单 · 范围，而非影响"></div><hr>
+      <h3>FoodSense</h3><div class="sub" data-t="Delivery receipt · scope only|交付清单 · 仅列范围"></div><hr>
       <div class="ri"><i>✓</i><div><b data-t="Delivered|已交付"></b><p data-t="Persona, scenario, product proposal; 10 paper screens, 25 iOS states in 4 flows, 3 clickable prototypes.|画像、场景和产品方案；10 张纸稿、4 条流程共 25 个 iOS 状态、3 个可点击原型。"></p></div></div>
       <div class="ri"><i>✓</i><div><b data-t="Evidence|依据"></b><p data-t="Design decisions trace to two client-supplied interviews. No usability-test results exist yet.|设计决策来自客户提供的两份访谈。目前没有可用性测试结果。"></p></div></div>
       <div class="ri"><i>✓</i><div><b data-t="Prototype scope|原型范围"></b><p data-t="Detection and device output are simulated; recipes use a fixed catalogue. Recognition models and the e-nose were not built.|识别与设备输出是模拟的；食谱来自固定目录。没有构建识别模型和电子鼻。"></p></div></div>

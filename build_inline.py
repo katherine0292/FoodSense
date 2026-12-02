@@ -3,7 +3,9 @@
 Every picture is compressed to WebP and embedded once as a data URI; the walkthrough video stays a separate file
 (its cover is embedded). Usage (repo root): python3 build_inline.py
 """
-import base64, io, json, re
+import base64, io, json, re, sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import scale_css
 from pathlib import Path
 from PIL import Image
 
@@ -44,6 +46,7 @@ def main():
         "new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(fix)})}).observe(document.documentElement,{childList:true,subtree:true});"
         "document.addEventListener('DOMContentLoaded',function(){fix(document.body)})})();</script>\n")
     html = html.replace("<body>", "<body>\n" + resolver, 1)
+    html = scale_css.apply(html)
     OUT.write_text(html, encoding="utf-8")
     print(f"{len(img_map)} images, {total/1024:.0f} KB, index.html {OUT.stat().st_size/1024:.0f} KB")
 
