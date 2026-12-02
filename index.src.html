@@ -22,7 +22,7 @@ html.zh .mono{font-weight:400;letter-spacing:.06em}
 lat{font-weight:inherit}html.zh lat{font-weight:var(--fw,inherit);letter-spacing:var(--ls,inherit)}
 .dk{background:var(--plum);color:#F3EEE6;--ink:#F3EEE6;--ink2:#C9BBAE;--ink3:#9488B0;--line:rgba(243,238,230,.16)}
 
-.bar{position:fixed;inset:0 0 auto;z-index:70;display:flex;align-items:center;gap:16px;padding:14px max(var(--px),calc((100% - var(--w)) / 2 + var(--px)));pointer-events:none}
+.bar{position:fixed;inset:0 0 auto;z-index:70;display:flex;align-items:center;gap:16px;padding:14px clamp(20px,6vw,96px);pointer-events:none}
 .bar>*{pointer-events:auto}
 .bar .w{font-size:15px;color:#1A1612;white-space:nowrap;transition:color .3s}.bar.on-dk .w{color:#fff}.bar .sp{flex:1}
 .lang{display:flex;gap:2px;padding:3px;background:rgba(23,19,15,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(243,238,230,.16);border-radius:99px}
@@ -435,7 +435,7 @@ function labels(){rb.forEach((b,i)=>b.querySelector('em').textContent=T(NAV[i].d
 function railUpdate(force){let c=0;NAV.forEach((el,i)=>{if(el.getBoundingClientRect().top<innerHeight*.45)c=i});
   if(c===cur&&!force)return;cur=c;rb.forEach((b,i)=>{b.classList.toggle('done',i<c);b.classList.toggle('now',i===c)});
   fill.style.height=(c/(NAV.length-1)*100)+'%'}
-function onScroll(){const e=document.elementFromPoint(Math.min(innerWidth-2,120),22);$('#bar').classList.toggle('on-dk',!!(e&&e.closest('.hero,.dk')));railUpdate()}
+function onScroll(){const e=document.elementsFromPoint(Math.min(innerWidth-2,120),22).find(x=>!x.closest('.bar'));$('#bar').classList.toggle('on-dk',!!(e&&e.closest('.hero,.dk')));railUpdate()}
 addEventListener('scroll',onScroll,{passive:true});
 
 function tick(){const n=$$('.try .chip.on').length;$('#tcount').textContent=n===0?T('0 of 4 added · nothing is added until you confirm|已添加 0/4 · 确认前不会加入任何食材'):T(n+' of 4 added to the pantry|已加入食材库 '+n+'/4')}
