@@ -1,6 +1,6 @@
 # FoodSense iOS high-fidelity design
 
-**Shangcheng (Katherine) Lin · Independent commissioned design**
+**Shangcheng (Katherine) Lin · Internship design work**
 
 The 25 screens share an iPhone 16 Pro canvas of 402 × 874 pt. The PNG exports are at 3×. The [full overview](overview.jpg) shows the visual system and screen sequence.
 

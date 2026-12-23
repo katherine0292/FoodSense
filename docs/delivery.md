@@ -1,6 +1,6 @@
 # Delivery walkthrough
 
-**FoodSense · Independent commissioned design · Shangcheng (Katherine) Lin**
+**FoodSense · Internship design work · Shangcheng (Katherine) Lin**
 
 | Capability | Review path |
 | --- | --- |

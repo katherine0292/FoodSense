@@ -1,6 +1,6 @@
 # FoodSense
 
-**iOS UI/UX design for an AI-assisted fridge inventory and cooking app · Independent client commission · Katherine Lin**
+**iOS UI/UX design for an AI-assisted fridge inventory and cooking app · Internship at pantrypal · Katherine Lin**
 
 [Portfolio page](index.html) · [Final iOS prototype](prototypes/ios/index.html) · [Delivery walkthrough](docs/delivery.md) · [Design case study](docs/case-study.md)
 
@@ -13,8 +13,8 @@ FoodSense helps budget-conscious international residents in Sydney see what is i
 | | |
 |---|---|
 | **Role** | UI/UX designer: interaction design, visual design, prototyping |
-| **Commissioning team** | pantrypal |
-| **Client input** | Commission brief and two interview records |
+| **Team** | pantrypal |
+| **Input provided** | Requirements brief and two interview records |
 | **Users** | Residents with limited storage, a fixed budget and a shared fridge |
 | **Platform** | iOS, iPhone 16 Pro canvas (402 × 874 pt) |
 | **Deliverables** | Persona and scenario · 10 paper screens · 25 iOS screens in four flows · 3 clickable prototypes |
@@ -67,7 +67,7 @@ The [product proposal](docs/product-proposal.md) specifies the system behaviour 
 | [Interaction exploration](prototypes/exploration/index.html) | An alternative layout for inventory, device and recipe browsing. |
 | [Paper prototype](prototypes/paper/README.md) | Ten sketched screens from Home to Meal complete. |
 | [iOS design boards](prototypes/high-fidelity/README.md) | 25 screens at 3× and four flow boards. |
-| [Research](docs/research/README.md), [scenarios](docs/scenarios.md), [commission brief](docs/commission-brief.md) | Interview records, persona, dinner scenario, scope and acceptance criteria. |
+| [Research](docs/research/README.md), [scenarios](docs/scenarios.md), [requirements brief](docs/requirements-brief.md) | Interview records, persona, dinner scenario, scope and acceptance criteria. |
 
 To try the main flow, open the final prototype and go to **Add food → Scan groceries → Review food**, then **Today → Use first**, then **Today → Explore → Find my recipe**.
 

@@ -1,6 +1,6 @@
 # FoodSense paper prototype
 
-**Independent commissioned design study · Shangcheng (Katherine) Lin**
+**Internship design study · Shangcheng (Katherine) Lin**
 
 The sketches map the first version of the journey, from spotting food to use first to completing a meal. [Download the paper walkthrough](paper-prototype.pdf) or open a screen below.
 

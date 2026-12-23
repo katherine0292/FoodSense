@@ -1,8 +1,8 @@
 # FoodSense case study
 
-**Independent commissioned AI product and UX design · Shangcheng (Katherine) Lin**
+**AI product and UX design internship at pantrypal · Shangcheng (Katherine) Lin**
 
-I independently accepted the FoodSense commission. I designed the product around a practical decision at the end of a busy day: what can I cook now with ingredients I should use first? The product brings together shelf visibility, inventory and recipe guidance so that a person can act on a reminder without starting a second search.
+During my internship at pantrypal I designed the product around a practical decision at the end of a busy day: what can I cook now with ingredients I should use first? The product brings together shelf visibility, inventory and recipe guidance so that a person can act on a reminder without starting a second search.
 
 ## What informed the design
 

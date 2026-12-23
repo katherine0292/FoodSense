@@ -1,8 +1,8 @@
-# FoodSense commission brief
+# FoodSense requirements brief
 
-**English rendering of the supplied client brief**
+**English rendering of the supplied requirements**
 
-**Project delivery** · Commissioning team: pantrypal. Shangcheng (Katherine) Lin independently accepted and carried out the FoodSense design commission. The scope and acceptance criteria below follow the supplied brief.
+**Project delivery** · Team: pantrypal. Shangcheng (Katherine) Lin carried out the FoodSense design as a design intern. The scope and acceptance criteria below follow the supplied brief.
 
 Design a mobile experience that helps budget-conscious international residents in Sydney keep track of groceries, notice ingredients approaching their use-by dates, and make a meal from what is already available. Focus on people living with limited storage or a shared kitchen, and cover three moments: putting groceries away, checking stock on the way home, and cooking dinner.
 

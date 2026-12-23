@@ -1,6 +1,6 @@
 # Product proposal
 
-**FoodSense and Javic · Independent commissioned design · Shangcheng (Katherine) Lin**
+**FoodSense and Javic · Internship design work · Shangcheng (Katherine) Lin**
 
 ## Product choice
 
