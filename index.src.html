@@ -440,7 +440,7 @@ addEventListener('scroll',onScroll,{passive:true});
 
 function tick(){const n=$$('.try .chip.on').length;$('#tcount').textContent=n===0?T('0 of 4 added · nothing is added until you confirm|已添加 0/4 · 确认前不会加入任何食材'):T(n+' of 4 added to the pantry|已加入食材库 '+n+'/4')}
 function applyText(){$$('[data-t]').forEach(el=>{el.innerHTML=T(el.dataset.t);delete el.dataset.ph});phrase();labels();railUpdate(true);tick()}
-function setLang(l){L=l;R.lang=l==='en'?'en':'zh-CN';R.classList.toggle('zh',l!=='en');$('#l-zh').setAttribute('aria-pressed',l!=='en');$('#l-en').setAttribute('aria-pressed',l==='en');ss('fs-lang',l);applyText();buildFridge();document.dispatchEvent(new Event('portfolio:language'))}
+function setLang(l){L=l;R.lang=l==='en'?'en':'zh-CN';R.classList.toggle('zh',l!=='en');$('#l-zh').setAttribute('aria-pressed',l!=='en');$('#l-en').setAttribute('aria-pressed',l==='en');ss('fs-lang-d',l);applyText();buildFridge();document.dispatchEvent(new Event('portfolio:language'))}
 $('#l-zh').onclick=()=>setLang('zh');$('#l-en').onclick=()=>setLang('en');
 $('#backLink').addEventListener('click',e=>{try{if(document.referrer&&new URL(document.referrer).pathname.indexOf('/portfolio')===0&&history.length>1){e.preventDefault();history.back()}}catch(x){}});
 
@@ -475,7 +475,7 @@ const v=$('video[data-poster]');if(v)v.poster=U(v.dataset.poster);
 const lb=$('#lb');document.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(z){lb.querySelector('img').src=U(z.dataset.zoom);lb.classList.add('on')}else if(lb.classList.contains('on'))lb.classList.remove('on')});
 addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 $('#copy').onclick=()=>{const m=$('#mail').textContent;(navigator.clipboard?navigator.clipboard.writeText(m):Promise.reject()).catch(()=>{}).finally(()=>{const b=$('#copy');b.textContent=L==='en'?'Copied':'已复制';setTimeout(()=>b.textContent=L==='en'?'Copy':'复制',1500)})};
-setLang(gs('fs-lang')==='zh'?'zh':'en');onScroll();pinUpdate();
+setLang(gs('fs-lang-d')==='en'?'en':'zh');onScroll();pinUpdate();
 })();
 </script>
 </body></html>

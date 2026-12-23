@@ -7,7 +7,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const NAV=$$('section.ch').map((s,i)=>({id:s.id,k:s.dataset.nav,n:String(i+1).padStart(2,'0')}));
 
 function applyText(){$$('[data-k]').forEach(el=>{el.innerHTML=t(el.dataset.k)})}
-function setLang(l){L=l;R.lang=l==='en'?'en':'zh-CN';R.classList.toggle('zh',l!=='en');$('#l-zh').setAttribute('aria-pressed',l!=='en');$('#l-en').setAttribute('aria-pressed',l==='en');ss('fs-lang',l);applyText();renderAll()}
+function setLang(l){L=l;R.lang=l==='en'?'en':'zh-CN';R.classList.toggle('zh',l!=='en');$('#l-zh').setAttribute('aria-pressed',l!=='en');$('#l-en').setAttribute('aria-pressed',l==='en');ss('fs-lang-d',l);applyText();renderAll()}
 $('#l-zh').onclick=()=>setLang('zh');$('#l-en').onclick=()=>setLang('en');
 
 /* rail, menu, chip */
@@ -83,6 +83,6 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-zoom]');if
 $('#copy').onclick=async function(){try{await navigator.clipboard.writeText($('#mail').textContent);this.textContent=t('ft.copied')}catch(e){const r=document.createRange();r.selectNodeContents($('#mail'));const s=getSelection();s.removeAllRanges();s.addRange(r)}};
 
 function renderAll(){buildNav();buildScenes();if(curIdx>=0){const i=curIdx;curIdx=-2;setNow(i)}}
-setLang(gs('fs-lang')==='zh'?'zh':'en');onScroll();
+setLang(gs('fs-lang-d')==='en'?'en':'zh');onScroll();
 window.CU={COPY,lang:()=>L,rerender:()=>setLang(L)};
 })();
